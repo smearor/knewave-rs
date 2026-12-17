@@ -1,0 +1,19 @@
+[package]
+name = "knewave"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Knewave typeface as embedded font constants - a bold brush-marker display face by Tyler Finck (The League of Moveable Type), SIL Open Font License."
+
+[features]
+default = []
+regular = []
+outline = []
+all = ["regular", "outline"]
+
+[dependencies]
+smearor-commons-font.workspace = true
